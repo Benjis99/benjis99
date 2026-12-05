@@ -10,9 +10,9 @@
 
 <a href="https://kladkartan.se">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Benjis99/Benjis99/main/assets/kladkartan-dark.png" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Benjis99/Benjis99/main/assets/kladkartan-light.png" />
-    <img alt="Klädkartan start page: Ge dina kläder ett nytt liv, nära dig." src="https://raw.githubusercontent.com/Benjis99/Benjis99/main/assets/kladkartan-light.png" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Benjis99/benjis99/main/assets/kladkartan-dark.png" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Benjis99/benjis99/main/assets/kladkartan-light.png" />
+    <img alt="Klädkartan start page: Ge dina kläder ett nytt liv, nära dig." src="https://raw.githubusercontent.com/Benjis99/benjis99/main/assets/kladkartan-light.png" width="100%" />
   </picture>
 </a>
 
