@@ -30,7 +30,7 @@
 </p>
 
 <p>
-  <sub>Built with React 19, TanStack Start, MapLibre GL, Supabase and Cloudflare Workers. Source: <a href="https://github.com/Benjis99/kk-clothing-map">Benjis99/kk-clothing-map</a></sub>
+  <sub>Built with React 19, TanStack Start, MapLibre GL, Supabase and Cloudflare Workers. Source:</sub>
 </p>
 
 <h2>👨‍💻 About me</h2>
